@@ -1,4 +1,4 @@
-var CACHE = "storeplus-v7";
+var CACHE = "storeplus-v8";
 var FILES = ["./", "index.html", "app.js", "content.js", "manifest.json", "icon.svg", "icon-192.png", "icon-512.png", "icon-maskable-512.png"];
 
 self.addEventListener("install", function(e){
