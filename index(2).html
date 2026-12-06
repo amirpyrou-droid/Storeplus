@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>STOREPLUS</title>
+<meta name="description" content="تعلّم أساسيات التسويق والتعامل مع الزبائن وعرض المنتجات وإدارة الموظفين والبيع الناجح">
+<meta name="theme-color" content="#121e33">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="STOREPLUS">
+<style>
+:root{
+  --bg:#f3f6f9; --card:#ffffff; --ink:#121e33; --muted:#5f6f86; --line:#dfe6ee;
+  --brand:#0f8f77; --accent:#1cb99a; --blue:#4285d4; --ok:#129a80; --bad:#c0392b; --soft:#e3f5f1; --on:#ffffff;
+  --r:16px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0b1424; --card:#121e33; --ink:#eaf0f7; --muted:#9fb0c8; --line:#22314a; --soft:#143a3e; --brand:#1cb99a; --ok:#1cb99a; --on:#05231e;}
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0}
+body{
+  background:var(--bg);color:var(--ink);
+  font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",system-ui,sans-serif;
+  line-height:1.8;font-size:17px;
+  padding-bottom:calc(76px + env(safe-area-inset-bottom));
+}
+header{
+  background:#121e33;color:#fff;border-bottom:3px solid #1cb99a;padding:calc(14px + env(safe-area-inset-top)) 16px 14px;
+  position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;
+}
+header h1{font-size:18px;margin:0;flex:1}
+header button{background:rgba(255,255,255,.18);color:#fff;border:0;border-radius:10px;padding:6px 12px;font:inherit;font-size:14px}
+main{max-width:720px;margin:0 auto;padding:16px}
+.hello{background:linear-gradient(135deg,#121e33,#1d3556);color:#fff;border-radius:var(--r);padding:20px;margin-bottom:16px}
+.hello h2{margin:0 0 4px;font-size:20px}
+.hello p{margin:0 0 12px;opacity:.9;font-size:15px}
+.bar{height:10px;background:rgba(255,255,255,.25);border-radius:99px;overflow:hidden}
+.bar>i{display:block;height:100%;background:#1cb99a;border-radius:99px;transition:width .4s}
+.search{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:16px;margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:12px}
+.mod{display:flex;gap:14px;align-items:center;cursor:pointer;width:100%;text-align:right;font:inherit;color:inherit}
+.mod .ic{font-size:30px;background:var(--soft);width:56px;height:56px;border-radius:14px;display:grid;place-items:center;flex:none}
+.mod h3{margin:0;font-size:17px}
+.mod p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.mod .meta{font-size:13px;color:var(--brand);margin-top:4px}
+.back{background:none;border:0;color:var(--brand);font:inherit;font-size:15px;padding:0;margin-bottom:10px;cursor:pointer}
+h2.t{font-size:22px;margin:4px 0 12px}
+.lesson{display:flex;gap:12px;align-items:center;width:100%;text-align:right;font:inherit;color:inherit;cursor:pointer}
+.lesson .n{width:34px;height:34px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:700;color:var(--brand);flex:none}
+.lesson.done .n{background:var(--ok);color:var(--on)}
+.lesson span{flex:1}
+.pill{display:inline-block;background:var(--soft);color:var(--brand);border-radius:99px;padding:2px 12px;font-size:13px}
+.body p{margin:0 0 12px}
+ul.pts{padding:0 20px 0 0;margin:0 0 14px}
+ul.pts li{margin-bottom:6px}
+.tip{background:#e8f1fc;color:#1d3a63;border-right:4px solid var(--blue);border-radius:10px;padding:12px 14px;margin:14px 0;font-size:16px}
+@media (prefers-color-scheme:dark){.tip{background:#14284a;color:#cfe0f8}}
+.tip.ex{background:var(--soft);color:var(--ink);border-right-color:var(--accent)}
+.btn{display:block;width:100%;background:var(--brand);color:var(--on);border:0;border-radius:12px;padding:14px;font:inherit;font-weight:700;font-size:17px;margin-top:10px;cursor:pointer}
+.btn.alt{background:var(--soft);color:var(--brand)}
+.row{display:flex;gap:10px}
+.row .btn{margin-top:14px}
+.opt{display:block;width:100%;text-align:right;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;font:inherit;color:inherit;cursor:pointer}
+.opt.ok{border-color:var(--ok);background:rgba(31,138,91,.12)}
+.opt.bad{border-color:var(--bad);background:rgba(192,57,43,.12)}
+.exp{font-size:15px;color:var(--muted);margin:4px 0 12px}
+.score{font-size:46px;text-align:center;margin:12px 0}
+.center{text-align:center}
+nav{
+  position:fixed;bottom:0;inset-inline:0;background:var(--card);border-top:1px solid var(--line);
+  display:flex;padding:6px 8px calc(6px + env(safe-area-inset-bottom));z-index:6;
+}
+nav button{flex:1;background:none;border:0;color:var(--muted);font:inherit;font-size:12px;padding:6px;cursor:pointer}
+nav button b{display:block;font-size:22px;font-weight:400}
+nav button.on{color:var(--brand);font-weight:700}
+.about h3{margin:0 0 6px}
+.about p{margin:0 0 10px;color:var(--muted)}
+.install{display:none}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:10px}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="ttl">STOREPLUS</h1>
+  <button id="installBtn" class="install" type="button">تثبيت</button>
+</header>
+<main id="app"><p style="padding:24px;text-align:center">جارٍ التحميل…</p></main>
+<nav>
+  <button data-go="#/" id="n1"><b>🏠</b>الرئيسية</button>
+  <button data-go="#/search" id="n2"><b>🔎</b>بحث</button>
+  <button data-go="#/progress" id="n3"><b>📊</b>تقدمي</button>
+  <button data-go="#/about" id="n4"><b>ℹ️</b>حول</button>
+</nav>
+<script>
+function __fail(el){var a=document.getElementById("app");if(a)a.innerHTML='<pre dir="ltr" style="white-space:pre-wrap;padding:14px;color:#ff8a7a;font-size:13px">LOAD FAILED: '+el.src+'</pre>';}
+</script>
+<script src="content.js" onerror="__fail(this)"></script>
+<script src="app.js" onerror="__fail(this)"></script>
+</body>
+</html>
